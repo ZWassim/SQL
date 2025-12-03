@@ -1,0 +1,73 @@
+
+1. MongoDB vs SQL Databases
+A comparison of two major database technologies
+
+2.MongoDB (NoSQL)
+
+Document-oriented (JSON-like BSON format)
+
+Flexible schema (fields can vary across documents)
+
+Ideal for unstructured or semi-structured data
+
+SQL Databases
+
+Table-based model (rows & columns)
+
+Fixed schema with predefined structure
+
+Ideal for structured data and strict relationships
+
+3. Scalability
+
+MongoDB
+
+Designed for horizontal scaling (sharding)
+
+Handles large, distributed data workloads easily
+
+SQL Databases
+
+Traditionally scale vertically (strong hardware)
+
+Some engines support horizontal scaling but more complex
+
+4.Query Language & Transactions
+
+MongoDB
+
+Uses MQL (MongoDB Query Language)
+
+Flexible queries for nested documents
+
+Supports ACID transactions but mainly designed for high speed
+
+SQL Databases
+
+Use SQL (standard, powerful query language)
+
+Strong ACID transaction support
+
+Excellent for complex joins and relational logic
+
+ 5 — Use Cases & When to Choose What
+
+MongoDB (Choose when...)
+
+Large amounts of unstructured data
+
+Need flexible schema
+
+Fast development / rapidly changing data models
+
+Real-time analytics, IoT, social apps
+
+SQL Databases (Choose when...)
+
+Strong consistency required
+
+Complex relationships between data
+
+Financial, banking, and enterprise systems
+
+Data integrity and structure are critical
